@@ -13,7 +13,7 @@ Aplikasi UAP Pemrograman Berbasis Web untuk NPM ganjil. Dibangun menggunakan PHP
 2. Jalankan Apache dan MySQL.
 3. Buka phpMyAdmin, lalu import file `database.sql`.
 4. Jika konfigurasi MySQL berbeda, sesuaikan `DB_HOST`, `DB_USER`, `DB_PASS`, dan `DB_NAME` pada `koneksi.php`.
-5. Buka `http://localhost/2507071013_Ananda_Raihan_Alfarizi_UTPWeb/auth.php`.
+5. Buka `http://localhost/2507071013_Ananda_Raihan_Alfarizi_UAPweb/auth.php`.
 6. Buat akun asisten melalui tab Registrasi, lalu login.
 
 ## Fitur
